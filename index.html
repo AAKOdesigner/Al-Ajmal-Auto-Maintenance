@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Ajmal Auto Maintenance | Sharjah</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f3f4f6;
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .bg-charcoal { background-color: #333333; }
+        .text-charcoal { color: #333333; }
+        .border-charcoal { border-color: #333333; }
+        .bg-silver { background-color: #D1D5DB; }
+        
+        .hero-gradient {
+            background: linear-gradient(rgba(51, 51, 51, 0.85), rgba(51, 51, 51, 0.85)), url('https://image.qwenlm.ai/public_source/efd425f7-bfdb-42d2-9c9e-0f66ec008076/128d2bc38-0095-4961-b0de-f3c774bdefdc.png') center/cover no-repeat;
+        }
+
+        .service-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .cta-button {
+            border: 1px solid white;
+            transition: all 0.3s ease;
+        }
+        .cta-button:hover {
+            background-color: white;
+            color: #333333;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border: 2px solid #333333;
+            transition: opacity 0.3s ease;
+        }
+        .gallery-img:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="bg-charcoal text-white py-4 px-6 sticky top-0 z-50 border-b border-gray-700">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-tools text-2xl text-silver"></i>
+                <span class="text-xl font-bold tracking-tighter uppercase">Al Ajmal Auto</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest">
+                <a href="#services" class="hover:text-silver transition">Services</a>
+                <a href="#gallery" class="hover:text-silver transition">Gallery</a>
+                <a href="#contact" class="hover:text-silver transition">Location</a>
+            </div>
+            <a href="tel:+971555894723" class="bg-white text-charcoal px-4 py-2 rounded-sm text-sm font-bold hover:bg-silver transition">
+                <i class="fas fa-phone-alt mr-2"></i> CALL NOW
+            </a>
+        </div>
+    </nav>
+
+    <!-- Section 1: Hero -->
+    <header class="hero-gradient text-white py-24 px-6 text-center md:py-40">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-black mb-6 tracking-tight uppercase">
+                Al Ajmal Auto Maintenance
+            </h1>
+            <p class="text-lg md:text-xl mb-10 text-gray-300 max-w-2xl mx-auto font-light">
+                Expert solutions for your vehicle. Premium Denting, Painting, Mechanical, and A/C Repairing in the heart of Sharjah.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="tel:+971555894723" class="cta-button bg-charcoal text-white px-8 py-4 rounded-none text-lg font-bold tracking-wider uppercase">
+                    Call Now: +971 55 589 4723
+                </a>
+                <a href="#services" class="bg-silver text-charcoal px-8 py-4 rounded-none text-lg font-bold tracking-wider uppercase hover:bg-white transition">
+                    Explore Services
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section 2: Services -->
+    <section id="services" class="py-20 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-black text-charcoal mb-4 uppercase">Our Expertise</h2>
+                <div class="w-20 h-1 bg-charcoal mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-silver p-8 border-t-4 border-charcoal">
+                    <div class="text-charcoal text-4xl mb-6">
+                        <i class="fas fa-paint-roller"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 uppercase text-charcoal">Car Painting & Denting</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Precision bodywork and professional oven-baked painting. We restore your car's finish to showroom quality using high-grade materials.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card bg-charcoal text-white p-8">
+                    <div class="text-silver text-4xl mb-6">
+                        <i class="fas fa-engine-warning"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 uppercase text-silver">Full Mechanical Repair</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        From engine diagnostics to suspension tuning. Our mechanics ensure your vehicle runs smoothly and safely on the road.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card bg-silver p-8 border-t-4 border-charcoal">
+                    <div class="text-charcoal text-4xl mb-6">
+                        <i class="fas fa-snowflake"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 uppercase text-charcoal">Precision A/C Servicing</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Don't let the heat get to you. We provide gas recharging, leak detection, and complete A/C system overhauls.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Photo Gallery -->
+    <section id="gallery" class="py-20 px-6 bg-gray-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-black text-charcoal mb-4 uppercase">Our Work</h2>
+                <div class="w-20 h-1 bg-charcoal mx-auto mb-6"></div>
+                <p class="text-gray-600 uppercase tracking-widest text-sm">Quality craftsmanship in every detail</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="bg-white p-3 border-2 border-charcoal">
+                    <img src="https://image.qwenlm.ai/public_source/efd425f7-bfdb-42d2-9c9e-0f66ec008076/128d2bc38-0095-4961-b0de-f3c774bdefdc.png" alt="Al Ajmal Shop Front" class="gallery-img shadow-md mb-3">
+                    <p class="text-charcoal font-bold text-center uppercase tracking-wide text-sm">Shop Exterior - Al Ajmal Auto</p>
+                </div>
+                <div class="bg-white p-3 border-2 border-charcoal">
+                    <img src="https://image.qwenlm.ai/public_source/efd425f7-bfdb-42d2-9c9e-0f66ec008076/18e7b18c2-1d21-4622-86cd-936b2801e574.png" alt="Service Bay" class="gallery-img shadow-md mb-3">
+                    <p class="text-charcoal font-bold text-center uppercase tracking-wide text-sm">Mechanical Service Bay</p>
+                </div>
+                <div class="bg-white p-3 border-2 border-charcoal">
+                    <img src="https://image.qwenlm.ai/public_source/efd425f7-bfdb-42d2-9c9e-0f66ec008076/1511b5217-0c74-4cab-9e22-687faa77f7fa.png" alt="Automotive Paint Work" class="gallery-img shadow-md mb-3">
+                    <p class="text-charcoal font-bold text-center uppercase tracking-wide text-sm">Professional Paint & Detailing</p>
+                </div>
+                <div class="bg-white p-3 border-2 border-charcoal">
+                    <img src="https://image.qwenlm.ai/public_source/efd425f7-bfdb-42d2-9c9e-0f66ec008076/1638da32b-bf8a-4430-9280-16ae05bf6ba4.png" alt="Mechanical Repair" class="gallery-img shadow-md mb-3">
+                    <p class="text-charcoal font-bold text-center uppercase tracking-wide text-sm">Engine & Mechanical Repair</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industrial Stats/Accent Section -->
+    <section class="bg-charcoal py-12 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-white">
+            <div>
+                <p class="text-3xl font-black text-silver">15+</p>
+                <p class="text-xs uppercase tracking-widest text-gray-400">Years Experience</p>
+            </div>
+            <div>
+                <p class="text-3xl font-black text-silver">5000+</p>
+                <p class="text-xs uppercase tracking-widest text-gray-400">Cars Restored</p>
+            </div>
+            <div>
+                <p class="text-3xl font-black text-silver">100%</p>
+                <p class="text-xs uppercase tracking-widest text-gray-400">Quality Assured</p>
+            </div>
+            <div>
+                <p class="text-3xl font-black text-silver">Sharjah</p>
+                <p class="text-xs uppercase tracking-widest text-gray-400">Location</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Contact & Location -->
+    <section id="contact" class="py-20 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12">
+            
+            <!-- Contact Info -->
+            <div>
+                <h2 class="text-3xl font-black text-charcoal mb-8 uppercase">Visit Our Shop</h2>
+                <div class="space-y-6">
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-charcoal text-white p-3 rounded-sm">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-charcoal uppercase text-sm">Location</h4>
+                            <p class="text-gray-600 font-bold">Al Ajmal Auto Maintenance</p>
+                            <p class="text-gray-600">Industrial Areas - Industrial Area</p>
+                            <p class="text-gray-600">Sharjah - United Arab Emirates</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-charcoal text-white p-3 rounded-sm">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-charcoal uppercase text-sm">Working Hours</h4>
+                            <p class="text-gray-600">Mon-Thu / Sat-Sun: 8am–1pm & 3pm–8pm</p>
+                            <p class="text-gray-600 font-semibold">Friday: 8am–11am (Morning Only)</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-charcoal text-white p-3 rounded-sm">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-charcoal uppercase text-sm">Phone Number</h4>
+                            <p class="text-gray-600">+971 55 589 4723</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-10 flex flex-col sm:flex-row gap-4">
+                    <a href="https://wa.me/971555894723" class="inline-flex items-center justify-center space-x-2 bg-green-600 text-white px-6 py-3 rounded-sm font-bold hover:bg-green-700 transition uppercase tracking-tighter">
+                        <i class="fab fa-whatsapp text-xl"></i>
+                        <span>Chat on WhatsApp</span>
+                    </a>
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=Al+Ajmal+Auto+Maintenance+Industrial+Area+Sharjah" target="_blank" class="inline-flex items-center justify-center space-x-2 bg-charcoal text-white px-6 py-3 rounded-sm font-bold hover:bg-black transition uppercase tracking-tighter border border-white">
+                        <i class="fas fa-directions"></i>
+                        <span>Get Directions</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Real Map Embed -->
+            <div class="h-80 md:h-full bg-silver min-h-[400px] border-4 border-charcoal overflow-hidden">
+                <iframe 
+                    width="100%" 
+                    height="100%" 
+                    frameborder="0" 
+                    scrolling="no" 
+                    marginheight="0" 
+                    marginwidth="0" 
+                    src="https://maps.google.com/maps?q=Al%20Ajmal%20Auto%20Maintenance%20Industrial%20Area%20Sharjah&t=&z=15&ie=UTF8&iwloc=&output=embed">
+                </iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Section 4: Footer -->
+    <footer class="bg-charcoal text-white py-12 px-6 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-6 md:mb-0">
+                <div class="flex items-center space-x-2 justify-center md:justify-start mb-2">
+                    <i class="fas fa-tools text-xl text-silver"></i>
+                    <span class="text-lg font-bold tracking-tighter uppercase">Al Ajmal Auto</span>
+                </div>
+                <p class="text-gray-500 text-xs text-center md:text-left uppercase tracking-widest">
+                    &copy; 2024 Al Ajmal Auto Maintenance. All Rights Reserved.
+                </p>
+            </div>
+
+            <div class="flex space-x-6">
+                <a href="#" class="text-gray-400 hover:text-white transition text-xl"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="text-gray-400 hover:text-white transition text-xl"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-gray-400 hover:text-white transition text-xl"><i class="fab fa-google"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Mobile CTA -->
+    <div class="md:hidden fixed bottom-0 left-0 right-0 bg-charcoal border-t border-gray-700 p-4 flex gap-4 z-50">
+        <a href="tel:+971555894723" class="flex-1 bg-white text-charcoal text-center py-3 font-bold uppercase tracking-tighter text-sm flex items-center justify-center">
+            <i class="fas fa-phone-alt mr-2"></i> Call
+        </a>
+        <a href="https://wa.me/971555894723" class="flex-1 bg-green-600 text-white text-center py-3 font-bold uppercase tracking-tighter text-sm flex items-center justify-center">
+            <i class="fab fa-whatsapp mr-2 text-lg"></i> WhatsApp
+        </a>
+    </div>
+
+</body>
+</html>
